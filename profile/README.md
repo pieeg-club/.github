@@ -2,12 +2,10 @@ Let's move neurotechnology forward together. Feel free to contribute and partici
 PiEEG [Doc](https://docs.pieeg.com/)   
 PiEEG - Server, [Software for PiEEG, PiEEG-16, ironbci, and MicroBCI](https://github.com/pieeg-club/PiEEG-server)      
 
-Free [courses in Udemy](https://www.udemy.com/user/ildar-rakhmatulin/) for PiEEG users    
-ML and EEG, DL and EEG, ChatGPT and EEG, etc    
+Free EEG [courses in Udemy](https://www.udemy.com/user/ildar-rakhmatulin/) for PiEEG users      
   
 Support Via PiEEG [Discord](https://discord.gg/RnCdpwbywx)      
-Contact: pieeg@pieeg.com  
-https://pieeg.com/
+https://pieeg.com/  
 
-3D printer Boxes in PiEEG [Thingiverse](https://www.thingiverse.com/PiEEG/designs)      
+3D printer Boxes in PiEEG [Thingiverse](https://www.thingiverse.com/PiEEG/designs)        
  
