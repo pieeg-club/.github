@@ -9,10 +9,5 @@ Support Via PiEEG [Discord](https://discord.gg/RnCdpwbywx)
 Contact: pieeg@pieeg.com  
 https://pieeg.com/
 
-3D printer Boxes in PiEEG [Thingiverse](https://www.thingiverse.com/PiEEG/designs)    
-
-Wearable BCI - ironbci  
-BCI shield for Raspberry Pi, Arduino, Jetson Nano, and STM32     
-Active electrodes - bioron     
-Caps, cables, and electrodes  
-SDK, mobile application, software....    
+3D printer Boxes in PiEEG [Thingiverse](https://www.thingiverse.com/PiEEG/designs)      
+ 
