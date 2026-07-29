@@ -5,7 +5,5 @@ PiEEG - Server, [Software for PiEEG devices](https://github.com/pieeg-club/PiEEG
 Free EEG [courses in Udemy](https://www.udemy.com/user/ildar-rakhmatulin/) for PiEEG users      
   
 Support Via PiEEG [Discord](https://discord.gg/RnCdpwbywx)      
-https://pieeg.com/  
-
 3D printer Boxes in PiEEG [Thingiverse](https://www.thingiverse.com/PiEEG/designs)        
  
