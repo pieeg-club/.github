@@ -1,9 +1,9 @@
 Let's move neurotechnology forward together. Feel free to contribute and participate in the discussion, don't judge, and be open.  
 PiEEG [Doc](https://docs.pieeg.com/)   
 PiEEG - Server, [Software for PiEEG devices](https://github.com/pieeg-club/PiEEG-server)        
-
-Free EEG [courses in Udemy](https://www.udemy.com/user/ildar-rakhmatulin/) for PiEEG users      
-  
-Support Via PiEEG [Discord](https://discord.gg/RnCdpwbywx)      
 3D printer Boxes in PiEEG [Thingiverse](https://www.thingiverse.com/PiEEG/designs)        
+Free EEG [courses in Udemy](https://www.udemy.com/user/ildar-rakhmatulin/) for PiEEG users     
+
+Support Via PiEEG [Discord](https://discord.gg/RnCdpwbywx)      
+
  
