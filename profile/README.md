@@ -5,7 +5,7 @@
 ---
 
 <details>
-<summary><strong>Hardware (16 repositories)</strong> — Raspberry Pi, Jetson, Arduino, Wearable BLE, VR & Kits</summary>
+<summary><strong>Hardware (+16 repositories)</strong> — Raspberry Pi, Jetson, Arduino, Wearable BLE, VR & Kits</summary>
 
 | Device / Repo | Platform / Form Factor | Channels | Interface |
 | :--- | :--- | :--- | :--- |
@@ -29,7 +29,7 @@
 </details>
 
 <details>
-<summary><strong>Software & Ecosystem (7 repositories)</strong> — Server, Rust DSP, AI Agents, Robotics & Wearables</summary>
+<summary><strong>Software & Ecosystem (+10 repositories)</strong> — Server, Rust DSP, AI Agents, Robotics, Wearables, UX/DX & XR</summary>
 
 | Repository | Description |
 | :--- | :--- |
@@ -39,6 +39,9 @@
 | **[PiEEG-agent](https://github.com/pieeg-club/PiEEG-agent)** | Agentic MCP/LLM middleware to query, analyze, and act on live biosignals. |
 | **[octoKin](https://github.com/pieeg-club/octoKin)** | Open-source biosignal human-feedback layer for physical AI (ROS 2 / NVIDIA Isaac). |
 | **[octoWatch](https://github.com/pieeg-club/octoWatch)** | Garmin Connect IQ watch app for live 16-ch Octopus 16 EEG over BLE. |
+| **[bodyPress](https://github.com/pieeg-club/bodyPress)** | Your body writes a journal every day. BodyPress reads it. |
+| **[PiEEG-unity](https://github.com/pieeg-club/PiEEG-unity)** | Unity plugin for PiEEG-server — stream live EEG into Unity and build no-code neuro-reactive avatars. |
+| **[PiEEG Chrome Extension](https://github.com/pieeg-club/PiEEG-chrome)** | Real-time brain state feedback overlaid on any webpage. |
 | **[hello_world_octopus_16](https://github.com/pieeg-club/hello_world_octopus_16)** | Agent-optimized BCI hackathon starter with built-in 250 Hz simulator. |
 
 </details>
