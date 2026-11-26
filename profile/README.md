@@ -1,6 +1,6 @@
 **Full-stack hardware and open software for EEG, EMG, ECG & EOG—ready for the browser, AI, XR, and robotics.**
 
-[Website](https://pieeg.com/) · [Docs](https://docs.pieeg.com/) · [PiEEG Cloud](https://cloud.pieeg.com/) · [Discord](https://discord.gg/RnCdpwbywx) · [Discussions](https://github.com/orgs/pieeg-club/discussions)
+[Website](https://pieeg.com/) · [Docs](https://docs.pieeg.com/) · [PiEEG Cloud](https://cloud.pieeg.com/) · [Discord](https://discord.gg/RnCdpwbywx) · [Discussions](https://www.pieeg.com/community/discussions)
 
 ---
 
