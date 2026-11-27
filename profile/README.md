@@ -29,7 +29,7 @@
 </details>
 
 <details>
-<summary><strong>Software & Ecosystem (+10 repositories)</strong> — Server, Rust DSP, AI Agents, Robotics, Wearables, UX/DX & XR</summary>
+<summary><strong>Software & Ecosystem (+10 repositories)</strong> — Server, Rust DSP, AI Agents, Robotics, Wearables, hackathons & XR</summary>
 
 | Repository | Description |
 | :--- | :--- |
